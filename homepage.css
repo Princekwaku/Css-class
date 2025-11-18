@@ -1,0 +1,28 @@
+.navbar{
+    background-color: aqua;
+    height: 50px;
+}
+
+.hero{
+    background-color: aqua;
+    height: 100px;
+    margin-top: 20px;
+}
+
+.body{
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    background-color: aqua;
+    height: 200px;
+    width: 400px;
+    margin-top: 20px;
+}
+
+.footer{
+    background-color: aqua;
+    height: 50px;
+    margin-top: 50px;
+}
