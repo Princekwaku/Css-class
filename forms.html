@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="form-container bg-white rounded-lg">
+        <div class="form-header p-6">
+            <h1 class="text-2xl font-medium text-gray-800">Codetrain Registration Form</h1>
+            <p class="text-sm text-gray-600 mt-2">There are 3 steps in our application process. Firstly, fill out this enrolment form, and then our admissions team will reach out to you to find out if you are a good fit for the program. If you make it through, we will assist you to get started on the admissions process. </p>
+        </div>
+        <div class="p-6 space-y-6">
+            <div class="question-container p-6">
+                <div class="flex items-center">
+                    <h2 class="text-base font-normal text-gray-800">Full Name</h2>
+                    <span class="required-asterisk ml-1">*</span>
+                </div>
+                <input type="text" class="w-full py-2 mt-4" placeholder="Your answer">
+            </div>
+
+            <div class="question-container p-6">
+                <div class="flex items-center">
+                    <h2 class="text-base font-normal text-gray-800">Phone Number</h2>
+                    <span class="required-asterisk ml-1">*</span>
+                </div>
+                <input type="text" class="w-full py-2 mt-4" placeholder="Your answer">
+            </div>
+
+            <div class="question-container p-6">
+                <div class="flex items-center">
+                    <h2 class="text-base font-normal text-gray-800">Can you pay 60% or more of the full Codetrain fees (GHS6000)</h2>
+                    <span class="required-asterisk ml-1">*</span>
+                </div>
+                <div>
+                    <label class="radio option flex items-center p-3 curser-pointer">
+                        <input type="radio" name="payment-ability" class="mr-3">
+                        <span class="text-gray-800">No</span>
+                    </label>
+                    <label class="radio option flex items-center p-3 curser-pointer">
+                        <input type="radio" name="payment-ability" class="mr-3">
+                        <span class="text-gray-800">Yes</span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="question-container p-6">
+                <div class="flex items-center">
+                    <h2 class="text-base font-normal text-gray-800">Please indicate who is going to pay for your fees</h2>
+                    <span class="required-asterisk ml-1">*</span>
+                </div>
+                <div>
+                    <label class="radio option flex items-center p-3 curser-pointer">
+                        <input type="radio" name="payment-ability" class="mr-3">
+                        <span class="text-gray-800">Yourself</span>
+                    </label>
+                    <label class="radio option flex items-center p-3 curser-pointer">
+                        <input type="radio" name="payment-ability" class="mr-3">
+                        <span class="text-gray-800">Parent/Sponsor</span>
+                    </label>
+                    <label class="radio option flex items-center p-3 curser-pointer">
+                        <input type="radio" name="payment-ability" class="mr-3">
+                        <span class="text-gray-800">Organization</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-container p-6">
+                <div class="flex items-center">
+                    <h2 class="text-base font-normal text-gray-800">Location</h2>
+                    <span class="required-asterisk ml-1">*</span>
+                </div>
+                <input type="text" class="w-full py-2 mt-4" placeholder="Your answer">
+            </div>
+
+            <div class="question-container p-6">
+                <div class="flex items-center">
+                    <h2 class="text-base font-normal text-gray-800">How did you hear about Codetrain?</h2>
+                    <span class="required-asterisk ml-1">*</span>
+                </div>
+                <input type="text" class="w-full py-2 mt-4" placeholder="Your answer">
+            </div>
+
+            <div class="flex  justify-between items-center">
+                <div class="text-sm text-gray-500">Never submit passwords through Google Forms</div>
+                <button class="submit-btn text-black px-4 py-2 rounded">Submit</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
